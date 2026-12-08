@@ -133,7 +133,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "/home/aayushma/Desktop/Intern/To-Do/server/prisma/generated/prisma",
+      "value": "/home/aayushma/development/To-Do/server/prisma/generated/prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -147,7 +147,7 @@ const config = {
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "/home/aayushma/Desktop/Intern/To-Do/server/prisma/schema.prisma",
+    "sourceFilePath": "/home/aayushma/development/To-Do/server/prisma/schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
@@ -161,7 +161,6 @@ const config = {
     "db"
   ],
   "activeProvider": "mongodb",
-  "postinstall": true,
   "inlineDatasources": {
     "db": {
       "url": {
